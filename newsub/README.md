@@ -40,6 +40,7 @@ Uses both `SAP/btp` and `SAP/cloudfoundry` providers.
 - CF space role assignments: **space_manager**, **space_developer**
 - SAP AI Core managed service instance (`extended` plan)
 - SAP AI Core service key (credential binding)
+- You should be the Custom IAS Administrator with Application creation authorization.
 
 ## Deploying the resources
 

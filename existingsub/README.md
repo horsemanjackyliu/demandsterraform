@@ -12,6 +12,7 @@ Unlike the [`bidnewsub`](../bidnewsub/README.md) setup which creates a new subac
 - Custom IDP already configured on the subaccount
 - Cloud Foundry environment and `dev` space already created
 - BTP Global Account admin credentials
+- You should be the Custom IAS Administrator with Application creation authorization.
 
 ## Content of setup
 
@@ -74,6 +75,7 @@ cf_origin     = "<your-custom-idp-tenant>-platform"     # first segment of custo
 ```
 
 > Set `cf_origin` to match your IDP:
+>
 > - Custom IDP: `"<tenant>-platform"` (e.g. `"techrig-platform"`)
 > - Default SAP ID Service: `"sap.ids"`
 
@@ -117,13 +119,13 @@ terraform destroy -var-file="bidexisting.tfvars"
 
 ## Outputs
 
-| Output | Description |
-|---|---|
-| `subaccount_id` | Existing BTP subaccount ID |
-| `cf_space_id` | Existing CF dev space ID |
-| `ai_launchpad_subscription_url` | SAP AI Launchpad URL |
-| `sap_launchpad_subscription_url` | SAP Build Work Zone URL |
-| `hana_cloud_tools_subscription_url` | SAP HANA Cloud Tools URL |
-| `ai_core_instance_id` | SAP AI Core CF service instance ID |
-| `ai_core_service_key_id` | SAP AI Core service key binding ID |
-| `objectstore_instance_id` | SAP Object Store CF service instance ID |
+| Output                              | Description                             |
+| ----------------------------------- | --------------------------------------- |
+| `subaccount_id`                     | Existing BTP subaccount ID              |
+| `cf_space_id`                       | Existing CF dev space ID                |
+| `ai_launchpad_subscription_url`     | SAP AI Launchpad URL                    |
+| `sap_launchpad_subscription_url`    | SAP Build Work Zone URL                 |
+| `hana_cloud_tools_subscription_url` | SAP HANA Cloud Tools URL                |
+| `ai_core_instance_id`               | SAP AI Core CF service instance ID      |
+| `ai_core_service_key_id`            | SAP AI Core service key binding ID      |
+| `objectstore_instance_id`           | SAP Object Store CF service instance ID |
